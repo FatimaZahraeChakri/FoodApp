@@ -1,0 +1,257 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\FoodieApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|c:\\users\\user\\desktop\\foodieapp\\foodieapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|solutionrelative:foodieapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|c:\\users\\user\\desktop\\foodieapp\\foodieapp\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|solutionrelative:foodieapp\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|c:\\users\\user\\desktop\\foodieapp\\foodieapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|solutionrelative:foodieapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|c:\\users\\user\\desktop\\foodieapp\\foodieapp\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|solutionrelative:foodieapp\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|c:\\users\\user\\desktop\\foodieapp\\foodieapp\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|solutionrelative:foodieapp\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|c:\\users\\user\\desktop\\foodieapp\\foodieapp\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|solutionrelative:foodieapp\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|c:\\users\\user\\desktop\\foodieapp\\foodieapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|solutionrelative:foodieapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|c:\\users\\user\\desktop\\foodieapp\\foodieapp\\models\\foodiedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|solutionrelative:foodieapp\\models\\foodiedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|c:\\users\\user\\desktop\\foodieapp\\foodieapp\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|solutionrelative:foodieapp\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|c:\\users\\user\\desktop\\foodieapp\\foodieapp\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|solutionrelative:foodieapp\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|c:\\users\\user\\desktop\\foodieapp\\foodieapp\\views\\cart\\ordersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|solutionrelative:foodieapp\\views\\cart\\ordersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|c:\\users\\user\\desktop\\foodieapp\\foodieapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|solutionrelative:foodieapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|c:\\users\\user\\desktop\\foodieapp\\foodieapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|solutionrelative:foodieapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|c:\\users\\user\\desktop\\foodieapp\\foodieapp\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1767CDB7-AF87-4DBE-8E91-0E6605F2309B}|FoodieApp\\FoodieApp.csproj|solutionrelative:foodieapp\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "FoodieApp\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "FoodieApp\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T01:46:53.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FoodieApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FoodieApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAcwG4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T13:32:30.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "FoodieApp\\Controllers\\BookingsController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "FoodieApp\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T01:46:00.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FoodieApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FoodieApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T13:33:12.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "FoodieApp\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Controllers\\CartController.cs",
+              "RelativeToolTip": "FoodieApp\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAADwvxwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T19:55:18.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "FoodieApp\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "FoodieApp\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAACXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T19:29:57.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FoodieApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FoodieApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowDEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T13:41:30.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FoodieDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Models\\FoodieDbContext.cs",
+              "RelativeDocumentMoniker": "FoodieApp\\Models\\FoodieDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Models\\FoodieDbContext.cs",
+              "RelativeToolTip": "FoodieApp\\Models\\FoodieDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T00:36:14.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "FoodieApp\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Models\\Booking.cs",
+              "RelativeToolTip": "FoodieApp\\Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T22:02:03.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "FoodieApp\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "FoodieApp\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T19:52:04.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderSuccess.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Views\\Cart\\OrderSuccess.cshtml",
+              "RelativeDocumentMoniker": "FoodieApp\\Views\\Cart\\OrderSuccess.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Views\\Cart\\OrderSuccess.cshtml",
+              "RelativeToolTip": "FoodieApp\\Views\\Cart\\OrderSuccess.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T20:56:06.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "FoodieApp\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "FoodieApp\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T19:54:04.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Program.cs",
+              "RelativeDocumentMoniker": "FoodieApp\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Program.cs",
+              "RelativeToolTip": "FoodieApp\\Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAcwCkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T14:11:17.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "FoodieApp\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FoodieApp\\FoodieApp\\Models\\CartItem.cs",
+              "RelativeToolTip": "FoodieApp\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T14:05:01.35Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
